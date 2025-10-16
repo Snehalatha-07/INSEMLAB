@@ -1,0 +1,95 @@
+#root {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial;
+  color: #222;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.logo {
+  height: 5.2em;
+  padding: 0.8em;
+  will-change: filter;
+  transition: filter 300ms, transform 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+  transform: translateY(-4px);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.page-title {
+  font-size: 2rem;
+  margin-top: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.greeting-area {
+  margin: 1.25rem 0 1.5rem;
+}
+
+.name-input {
+  padding: 0.5rem 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  min-width: 220px;
+  font-size: 1rem;
+}
+
+.welcome-heading {
+  margin: 0.6rem 0 0;
+  color: #1e293b; /* slate-800 */
+}
+
+.student-list {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.student-list h2 {
+  margin: 0.25rem 0;
+  padding: 0.5rem 0.75rem;
+  background: #f8fafc; /* subtle card */
+  border-radius: 6px;
+  border: 1px solid #e6eef7;
+}
+
+.card {
+  padding: 1.25em;
+  margin-top: 1rem;
+}
+
+.read-the-docs {
+  color: #666;
+  margin-top: 1rem;
+}
